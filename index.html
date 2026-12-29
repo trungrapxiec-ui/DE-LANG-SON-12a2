@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kiểm tra cuối học kì I – Địa lí 12 | Mã đề 135</title>
+<style>
+:root{--navy:#142b4a;--blue:#2563eb;--pale:#eff6ff;--ink:#172033;--muted:#64748b;--line:#dbe3ee;--bg:#f3f6fb;--green:#15803d;--red:#b91c1c}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+header{background:linear-gradient(120deg,#122a49,#1e4d7c);color:#fff;padding:25px 16px 22px}
+.head{max-width:980px;margin:auto}.school{font-size:12px;letter-spacing:.12em;text-transform:uppercase;opacity:.8}
+h1{font-size:clamp(22px,4vw,32px);line-height:1.2;margin:8px 0}.sub{opacity:.88}
+.wrap{max-width:980px;margin:20px auto;padding:0 14px 50px}
+.topbar{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:#fff;border:1px solid var(--line);border-radius:15px;padding:14px 17px;position:sticky;top:8px;z-index:5;box-shadow:0 5px 20px #152b4910}
+.timer{font-weight:800;font-variant-numeric:tabular-nums;color:var(--navy);font-size:20px}.timer.warn{color:var(--red)}
+.progress{font-size:13px;color:var(--muted)}.bar{height:7px;background:#e8eef7;border-radius:99px;overflow:hidden;margin-top:5px;width:min(42vw,260px)}.bar>i{display:block;height:100%;width:0;background:var(--blue);transition:width .2s}
+.card{background:#fff;border:1px solid var(--line);border-radius:15px;padding:20px;margin-top:16px;box-shadow:0 4px 16px #152b4908}
+.section-title{font-size:19px;color:var(--navy);margin:0 0 4px}.hint{font-size:14px;color:var(--muted);margin:0 0 15px}
+.q{padding:15px 0;border-top:1px solid #edf1f6}.q:first-of-type{border-top:0}.q-title{font-weight:650;margin-bottom:10px}.qnum{color:var(--blue);font-weight:800;margin-right:5px}
+.options{display:grid;gap:8px}.option{display:flex;gap:10px;align-items:flex-start;padding:9px 11px;border:1px solid var(--line);border-radius:10px;cursor:pointer;transition:.15s}.option:hover{background:#f8fbff;border-color:#9bbcf5}.option:has(input:checked){background:var(--pale);border-color:#7aa7f8}.option input{margin-top:5px;accent-color:var(--blue);flex:none}
+.tfgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.tfitem{border:1px solid var(--line);border-radius:10px;padding:11px}.tfitem p{margin:0 0 8px}.tfchoices{display:flex;gap:16px}.tfchoices label{display:flex;align-items:center;gap:6px}.tfchoices input{accent-color:var(--blue)}
+.data{width:100%;border-collapse:collapse;margin:10px 0;font-size:14px}.data th,.data td{border:1px solid #cbd5e1;padding:7px;text-align:center}.data th{background:#f1f5f9}
+.chart{width:100%;max-width:640px;display:block;margin:10px auto;border:1px solid #e2e8f0;border-radius:10px;background:#fff}
+.shortinput{display:flex;gap:9px;align-items:center;max-width:330px}.shortinput input{width:100%;padding:11px 12px;border:1px solid #bdc9d9;border-radius:9px;font:inherit}.shortinput input:focus{outline:2px solid #93c5fd;border-color:var(--blue)}
+.actions{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:18px}.btn{border:0;border-radius:10px;padding:12px 18px;font:700 15px inherit;cursor:pointer}.primary{background:var(--blue);color:white}.primary:hover{background:#1d4ed8}.secondary{background:#e8eef7;color:var(--navy)}.btn:disabled{opacity:.5;cursor:not-allowed}
+.note{font-size:13px;color:var(--muted)}.lock{display:none;background:#ecfdf5;color:#166534;border:1px solid #bbf7d0;padding:13px 15px;border-radius:12px;margin-top:14px;font-weight:650}
+.result{display:none}.score{font-size:36px;font-weight:850;color:var(--navy)}.review{width:100%;border-collapse:collapse;font-size:14px;margin-top:12px}.review td,.review th{padding:9px;border-bottom:1px solid var(--line);text-align:left}.correct{color:var(--green);font-weight:700}.wrong{color:var(--red);font-weight:700}
+footer{text-align:center;color:var(--muted);font-size:12px;padding:25px}
+@media(max-width:600px){.card{padding:15px}.tfgrid{grid-template-columns:1fr}.topbar{top:4px}.bar{width:42vw}.data{font-size:12px}.data th,.data td{padding:5px}}
+</style>
+</head>
+<body>
+<header><div class="head"><div class="school">Sở Giáo dục và Đào tạo Lạng Sơn</div><h1>KIỂM TRA CUỐI HỌC KÌ I – LỚP 12</h1><div class="sub">Môn: Địa lí · Năm học 2026–2027 · <b>Mã đề 135</b> · Thời gian: 50 phút</div></div></header>
+<main class="wrap">
+<div class="topbar">
+ <div><div class="timer" id="timer">50:00</div><div class="note">Thời gian còn lại</div></div>
+ <div><div class="progress" id="progress">Đã trả lời 0/40 mục</div><div class="bar"><i id="bar"></i></div></div>
+ <div class="note">Tổng điểm: <b>10,0</b></div>
+</div>
+<div id="exam">
+<section class="card">
+<h2 class="section-title">PHẦN I. TRẮC NGHIỆM 4 LỰA CHỌN</h2><p class="hint">18 câu · 4,5 điểm · Mỗi câu đúng được 0,25 điểm. Chọn một đáp án.</p>
+<div id="mc"></div>
+</section>
+<section class="card">
+<h2 class="section-title">PHẦN II. TRẮC NGHIỆM ĐÚNG – SAI</h2><p class="hint">4 câu · 4,0 điểm · Mỗi câu đúng cả 4 ý được 1,0 điểm. Sai hoặc bỏ trống bất kì ý nào: 0 điểm câu đó.</p>
+<div id="tf"></div>
+</section>
+<section class="card">
+<h2 class="section-title">PHẦN III. TRẢ LỜI NGẮN</h2><p class="hint">6 câu · 1,5 điểm · Mỗi câu đúng được 0,25 điểm. Nhập kết quả số; có thể dùng dấu phẩy hoặc dấu chấm thập phân.</p>
+<div id="short"></div>
+</section>
+<div class="card">
+ <b>Kiểm tra trước khi nộp</b><p class="note">Sau khi nộp bài, toàn bộ đáp án sẽ bị khóa vĩnh viễn trên trình duyệt này. Bạn không thể sửa hoặc làm lại bài kiểm tra.</p>
+ <div class="actions"><button class="btn primary" id="submit">NỘP BÀI</button><span class="note" id="submitHint">Hãy kiểm tra câu trả lời trước khi nộp.</span></div>
+</div>
+</div>
+<div class="card result" id="result">
+<h2 class="section-title">KẾT QUẢ BÀI KIỂM TRA</h2><div class="score" id="score">0,00/10</div><div id="summary"></div><table class="review"><thead><tr><th>Phần</th><th>Kết quả</th><th>Điểm</th></tr></thead><tbody id="review"></tbody></table>
+<p class="note">Bài đã được khóa. Không thể thay đổi câu trả lời sau khi nộp.</p>
+</div>
+<div class="lock" id="locked">Bài thi này đã được nộp trước đó. Hệ thống đang ở chế độ chỉ xem.</div>
+</main><footer>Đề kiểm tra trực tuyến · Mã đề 135</footer>
+<script>
+const mcQuestions = [
+["Lao động nước ta ngày càng tham gia nhiều vào khu vực kinh tế phi nông nghiệp chủ yếu là do",["Đẩy mạnh quá trình hội nhập quốc tế.","Phát triển nền kinh tế nhiều thành phần.","Đẩy mạnh chuyên môn hóa sản xuất.","Quá trình công nghiệp hóa, hiện đại hóa."],"D"],
+["Giá trị sản phẩm nông sản của một số vùng ở nước ta chưa cao chủ yếu do",["Đất ở nhiều nơi đang bị thoái hóa.","Thị trường tiêu thụ nhiều biến động.","Công nghiệp chế biến còn lạc hậu.","Lực lượng lao động ít kinh nghiệm."],"C"],
+["Vật nuôi lấy thịt quan trọng nhất ở nước ta là",["Trâu.","Bò.","Lợn.","Dê."],"C"],
+["Biểu hiện nào sau đây thể hiện sự suy giảm tài nguyên nước ở nước ta?",["Giảm số lượng loài thủy sinh.","Thủy chế theo sát mùa mưa.","Sông ngòi chứa nhiều phù sa.","Nguồn nước mặt bị ô nhiễm."],"D"],
+["Khu dự trữ sinh quyển của nước ta được thành lập không nhằm mục đích nào sau đây?",["Giảm nhẹ tác động thiên tai.","Cung cấp gỗ cho xuất khẩu.","Ứng phó với biến đổi khí hậu.","Bảo vệ môi trường sinh thái."],"B"],
+["Đô thị nước ta",["Chưa thu hút được vốn đầu tư.","Chỉ có chức năng hành chính.","Ngày càng thu hẹp không gian.","Được đầu tư về cơ sở hạ tầng."],"D"],
+["Biện pháp chủ yếu để giải quyết tình trạng thiếu việc làm ở nước ta hiện nay là",["Đẩy mạnh đào tạo các nghề thủ công.","Hạn chế hợp tác quốc tế về lao động.","Giảm thiểu ứng dụng tiến bộ khoa học.","Đa dạng hóa các hoạt động về kinh tế."],"D"],
+["Vùng nuôi trồng thủy sản lớn nhất nước ta là",["Đông Nam Bộ.","Trung du và miền núi phía Bắc.","Đồng bằng sông Hồng.","Đồng bằng sông Cửu Long."],"D"],
+["Cơ sở chủ yếu để ngành nông nghiệp nước ta tham gia ngày càng sâu vào chuỗi giá trị toàn cầu là",["Mở rộng thị trường tiêu thụ và lai tạo giống có chất lượng cao.","Mở rộng diện tích đất canh tác và sử dụng hợp lí tài nguyên.","Nâng cao trình độ lao động nông nghiệp và tìm kiếm giống mới.","Tăng cường ứng dụng khoa học - công nghệ và thu hút đầu tư."],"D"],
+["Lạng Sơn trồng được cây ưa lạnh trong vụ đông chủ yếu là do",["Khí hậu có một mùa đông lạnh.","Mạng lưới sông ngòi dày đặc.","Có nhiều dãy núi đá vôi đồ sộ.","Tài nguyên sinh vật phong phú."],"A"],
+["Nhóm cây trồng nào sau đây có diện tích gieo trồng lớn nhất nước ta?",["Cây lương thực có hạt.","Cây ăn quả.","Cây công nghiệp hàng năm.","Cây công nghiệp lâu năm."],"A"],
+["Dân số nước ta có đặc điểm nào sau đây?",["Bước vào thời kì trẻ hóa dân số.","Dân tộc Kinh chiếm tỉ lệ nhỏ.","Tỉ số giới tính khi sinh cân bằng.","Tỉ lệ gia tăng dân số giảm dần."],"D"],
+["Miền Bắc và Đông Bắc Bắc Bộ có mùa đông lạnh điển hình nhất nước ta chủ yếu do",["Liền kề với vùng Biển Đông rất rộng lớn.","Có địa hình núi cao đồ sộ nhất cả nước.","Các dãy núi chạy theo hướng tây - đông.","Ảnh hưởng sâu sắc của gió mùa Đông Bắc."],"D"],
+["Số lượng trâu những năm qua của nước ta có xu hướng giảm chủ yếu do",["Chịu ảnh hưởng của dịch bệnh.","Cơ giới hóa trong nông nghiệp.","Nhu cầu thịt trâu giảm nhanh.","Tác động của biến đổi khí hậu."],"B"],
+["Nước ta nằm trên bán đảo nào sau đây?",["Đông Dương.","Tiểu Á.","Triều Tiên.","Mã Lai."],"A"],
+["Các mô hình trồng cây ăn quả hữu cơ được áp dụng rộng rãi ở nước ta nhằm",["Cung cấp việc làm cho lao động.","Nâng cao chất lượng sản phẩm.","Giảm tối đa giá thành sản phẩm.","Tăng thời gian bảo quản nông sản."],"B"],
+["Cơ cấu kinh tế theo thành phần kinh tế của nước ta có sự chuyển dịch chủ yếu do",["Sự tác động mạnh mẽ của các yếu tố về khoa học - công nghệ.","Thực hiện đường lối công nghiệp hóa, hiện đại hóa đất nước.","Áp dụng cơ chế thị trường theo định hướng xã hội chủ nghĩa.","Chú trọng phát triển các ngành kinh tế ứng dụng công nghệ cao."],"C"],
+["Cây ăn quả ở nước ta",["Diện tích có xu hướng tăng nhanh.","Chỉ được trồng ở khu vực miền núi.","Chưa có vùng đặc sản chỉ dẫn địa lí.","Hoàn toàn phục vụ cho xuất khẩu."],"A"]
+];
+const tfQuestions = [
+{title:"Câu 1. Cho biểu đồ diện tích một số cây công nghiệp lâu năm ở nước ta giai đoạn 2010–2025.",chart:true,items:[
+["Năm 2025 so với năm 2010, diện tích cao su tăng 165,3 nghìn ha.","Đúng"],
+["Giai đoạn 2010–2025, diện tích hồ tiêu tăng nhanh nhất chủ yếu do đẩy mạnh khai hoang.","Sai"],
+["Năm 2025 so với năm 2010, tốc độ tăng trưởng diện tích cà phê tăng thêm 36,6%.","Đúng"],
+["Giai đoạn 2010–2025, diện tích hồ tiêu có xu hướng tăng liên tục.","Sai"]]},
+{title:"Câu 2. Cho bảng số liệu số lao động có việc làm phân theo loại hình kinh tế năm 2010 và 2025 (triệu người).",table:[["Năm","Tổng số","Kinh tế Nhà nước","Kinh tế ngoài Nhà nước","Khu vực có vốn đầu tư nước ngoài"],["2010","49,1","5,0","42,4","1,7"],["2025","52,5","3,8","42,9","5,8"]],items:[
+["Năm 2025 so với năm 2010, tổng số lao động có việc làm của nước ta có xu hướng tăng.","Đúng"],
+["Năm 2025, số lao động làm việc trong khu vực có vốn đầu tư nước ngoài thấp hơn số lao động làm việc trong khu vực kinh tế Nhà nước.","Sai"],
+["Năm 2025 so với năm 2010, tỉ trọng lao động làm việc trong khu vực kinh tế ngoài Nhà nước tăng 0,5%.","Sai"],
+["Năm 2010, tỉ trọng lao động làm việc trong khu vực kinh tế Nhà nước chiếm 10,2% tổng số lao động có việc làm của nước ta.","Đúng"]]},
+{title:"Câu 3. Cho thông tin: Năm 2010, sản lượng thủy sản khai thác là 2,5 triệu tấn; năm 2025 đạt 3,9 triệu tấn. Khai thác diễn ra ở vùng biển ven bờ và tăng cường khai thác xa bờ gắn với bảo vệ chủ quyền biển đảo.",items:[
+["Sản lượng thủy sản khai thác nước ta tăng chủ yếu do có đường bờ biển dài, nguồn lợi hải sản phong phú với nhiều ngư trường trọng điểm.","Đúng"],
+["Giải pháp chủ yếu để đẩy mạnh khai thác thủy sản xa bờ ở nước ta là mở rộng thị trường tiêu thụ, tăng cường chế biến và truy xuất nguồn gốc sản phẩm.","Sai"],
+["Sản lượng thủy sản khai thác của nước ta có xu hướng tăng.","Đúng"],
+["Các công nghệ hiện đại được áp dụng trong sản xuất là khó khăn lớn nhất đối với hoạt động khai thác thủy sản ở nước ta hiện nay.","Sai"]]},
+{title:"Câu 4. Cho thông tin: Năm 2025, cây công nghiệp hàng năm chiếm 16,2% tổng diện tích cây công nghiệp nước ta. Các vùng trồng tập trung gồm mía, lạc, đậu tương ở một số vùng; tuy nhiên phát triển không ổn định.",items:[
+["Diện tích và sản lượng một số cây công nghiệp hàng năm biến động chủ yếu do hạn chế về nguồn vốn đầu tư, khả năng ứng dụng khoa học - công nghệ.","Sai"],
+["Cây công nghiệp hàng năm được trồng ở nhiều vùng của nước ta, phụ thuộc vào các điều kiện như đất đai, khí hậu và nhu cầu thị trường.","Đúng"],
+["Nước ta có cơ cấu cây công nghiệp hàng năm khá đa dạng.","Đúng"],
+["Tỉ trọng diện tích cây công nghiệp hàng năm trong tổng diện tích cây công nghiệp của nước ta cao hơn tỉ trọng diện tích cây công nghiệp lâu năm.","Sai"]]}
+];
+const shortQuestions=[
+["Năm 2025, diện tích tỉnh Lạng Sơn là 8,3 nghìn km², mật độ dân số 99 người/km². Quy mô dân số là bao nhiêu nghìn người? (Làm tròn đến hàng đơn vị).","822","nghìn người"],
+["Tỉ lệ dân thành thị năm 2025 cao hơn năm 2020 bao nhiêu phần trăm? Dân số thành thị: 35,9 và 39,6 triệu người; tổng dân số: 97,6 và 102,3 triệu người. (Làm tròn 1 chữ số thập phân).","1.9","%"],
+["Năm 2025, sản lượng lúa cả năm là 45 091,0 nghìn tấn, trong đó lúa mùa 8 658,0 nghìn tấn. Tỉ trọng lúa mùa là bao nhiêu? (Làm tròn 1 chữ số thập phân).","19.2","%"],
+["Nhiệt độ trung bình các tháng tại Tam Đường (°C): 13,1; 15,8; 18,3; 21,2; 23,1; 23,7; 24,2; 23,6; 23,6; 21,6; 17,0; 15,3. Tính biên độ nhiệt năm. (Làm tròn 1 chữ số thập phân).","11.1","°C"],
+["Số lượng lợn năm 2020 là 22,0 triệu con, năm 2025 là 26,7 triệu con. Năm 2025 tăng bao nhiêu lần so với năm 2020? (Làm tròn 2 chữ số thập phân).","1.21","lần"],
+["Lượng mưa thấp nhất năm 2025 tại Tuyên Quang là 6,5 mm; tại Bãi Cháy là 10,6 mm. Mức thấp nhất của Tuyên Quang thấp hơn Bãi Cháy bao nhiêu mm? (Làm tròn 1 chữ số thập phân).","4.1","mm"]
+];
+const mcKey=mcQuestions.map(x=>x[2]);
+const tfKey=[["Đúng","Sai","Đúng","Sai"],["Đúng","Sai","Sai","Đúng"],["Đúng","Sai","Đúng","Sai"],["Sai","Đúng","Đúng","Sai"]];
+const letters=["A","B","C","D"];
+function makeChart(){return `<svg class="chart" viewBox="0 0 640 310" role="img" aria-label="Biểu đồ diện tích cao su, cà phê và hồ tiêu"><rect width="640" height="310" fill="white"/><g stroke="#dbe3ee" stroke-width="1"><path d="M70 35H600M70 85H600M70 135H600M70 185H600M70 235H600"/></g><g fill="#475569" font-size="12"><text x="28" y="239">0</text><text x="20" y="189">200</text><text x="20" y="139">400</text><text x="20" y="89">600</text><text x="20" y="39">1000</text><text x="72" y="260">2010</text><text x="235" y="260">2015</text><text x="395" y="260">2020</text><text x="550" y="260">2025</text><text x="12" y="18">Nghìn ha</text></g><g fill="none" stroke-width="3"><path d="M80 108L245 39L410 52L570 57" stroke="#111827"/><path d="M80 96L245 74L410 61L570 45" stroke="#2563eb"/><path d="M80 227L245 210L410 202L570 208" stroke="#16a34a"/></g><g fill="#111827"><path d="M80 101l6 7-6 7-6-7zM245 32l6 7-6 7-6-7zM410 45l6 7-6 7-6-7zM570 50l6 7-6 7-6-7z"/></g><g fill="#2563eb"><rect x="76" y="92" width="8" height="8"/><rect x="241" y="70" width="8" height="8"/><rect x="406" y="57" width="8" height="8"/><rect x="566" y="41" width="8" height="8"/></g><g fill="#16a34a"><path d="M80 222l6 10H74zM245 205l6 10h-12zM410 197l6 10h-12zM570 203l6 10h-12z"/></g><g font-size="12" fill="#334155"><text x="80" y="290">◆ Cao su</text><text x="190" y="290" fill="#2563eb">■ Cà phê</text><text x="300" y="290" fill="#16a34a">▲ Hồ tiêu</text></g></svg>`}
+function tableHTML(rows){return `<div style="overflow-x:auto"><table class="data">${rows.map((r,i)=>`<tr>${r.map(c=>`<${i===0?'th':'td'}>${c}</${i===0?'th':'td'}>`).join('')}</tr>`).join('')}</table></div>`}
+function render(){
+ document.getElementById('mc').innerHTML=mcQuestions.map((q,i)=>`<div class="q"><div class="q-title"><span class="qnum">Câu ${i+1}.</span>${q[0]}</div><div class="options">${q[1].map((o,j)=>`<label class="option"><input type="radio" name="mc${i}" value="${letters[j]}"><span><b>${letters[j]}.</b> ${o}</span></label>`).join('')}</div></div>`).join('');
+ document.getElementById('tf').innerHTML=tfQuestions.map((q,i)=>`<div class="q"><div class="q-title">${q.title}</div>${q.chart?makeChart():''}${q.table?tableHTML(q.table):''}<div class="tfgrid">${q.items.map((it,j)=>`<div class="tfitem"><p><b>${'abcd'[j]})</b> ${it[0]}</p><div class="tfchoices"><label><input type="radio" name="tf${i}_${j}" value="Đúng"> Đúng</label><label><input type="radio" name="tf${i}_${j}" value="Sai"> Sai</label></div></div>`).join('')}</div></div>`).join('');
+ document.getElementById('short').innerHTML=shortQuestions.map((q,i)=>`<div class="q"><div class="q-title"><span class="qnum">Câu ${i+1}.</span>${q[0]}</div><div class="shortinput"><input type="text" inputmode="decimal" id="s${i}" placeholder="Nhập đáp án"><span>${q[2]}</span></div></div>`).join('');
+}
+function answered(){let n=0;mcQuestions.forEach((_,i)=>{if(document.querySelector(`input[name="mc${i}"]:checked`))n++});tfQuestions.forEach((_,i)=>{for(let j=0;j<4;j++)if(document.querySelector(`input[name="tf${i}_${j}"]:checked`))n++});shortQuestions.forEach((_,i)=>{if(document.getElementById('s'+i).value.trim())n++});return n}
+function updateProgress(){let n=answered();document.getElementById('progress').textContent=`Đã trả lời ${n}/40 mục`;document.getElementById('bar').style.width=(n/40*100)+'%'}
+document.addEventListener('change',updateProgress);document.addEventListener('input',updateProgress);
+let remaining=3000,submitted=false;
+function tick(){if(submitted)return;let m=Math.floor(remaining/60),s=remaining%60;let el=document.getElementById('timer');el.textContent=String(m).padStart(2,'0')+':'+String(s).padStart(2,'0');if(remaining<=300)el.classList.add('warn');if(remaining<=0){submitExam(true);return}remaining--}
+function norm(v){return v.trim().replace(',','.').replace(/\s/g,'')}
+function disableExam(){document.querySelectorAll('#exam input,#exam button').forEach(e=>e.disabled=true)}
+function submitExam(auto=false){
+ if(submitted)return;
+ if(!auto&&!confirm('Nộp bài ngay bây giờ? Sau khi nộp, bạn sẽ không thể sửa đáp án hoặc làm lại.'))return;
+ submitted=true;clearInterval(clock);
+ let mcScore=0,tfScore=0,shortScore=0,details=[];
+ mcQuestions.forEach((q,i)=>{let a=document.querySelector(`input[name="mc${i}"]:checked`)?.value||'Chưa trả lời';let ok=a===mcKey[i];if(ok)mcScore+=.25;details.push(['Trắc nghiệm câu '+(i+1),a,mcKey[i],ok,ok?.25:0]);});
+ tfQuestions.forEach((q,i)=>{let vals=[],ok=true;for(let j=0;j<4;j++){let a=document.querySelector(`input[name="tf${i}_${j}"]:checked`)?.value||'Chưa trả lời';vals.push(a);if(a!==tfKey[i][j])ok=false;}if(ok)tfScore+=1;details.push(['Đúng/sai câu '+(i+1),vals.join(' / '),tfKey[i].join(' / '),ok,ok?1:0]);});
+ shortQuestions.forEach((q,i)=>{let a=document.getElementById('s'+i).value.trim()||'Chưa trả lời';let ok=norm(a)===q[1];if(ok)shortScore+=.25;details.push(['Trả lời ngắn câu '+(i+1),a,q[1],ok,ok?.25:0]);});
+ let total=mcScore+tfScore+shortScore;
+ const result={total,mcScore,tfScore,shortScore,details,at:new Date().toISOString()};
+ try{localStorage.setItem('exam135_submitted',JSON.stringify(result));}catch(e){}
+ showResult(result);disableExam();document.getElementById('submitHint').textContent=auto?'Hết giờ – hệ thống đã tự động nộp bài.':'Đã nộp bài thành công.';
+}
+function showResult(r){document.getElementById('exam').style.display='none';document.getElementById('result').style.display='block';document.getElementById('locked').style.display='block';document.getElementById('score').textContent=r.total.toFixed(2).replace('.',',')+'/10,00 điểm';document.getElementById('summary').textContent=`Trắc nghiệm: ${r.mcScore.toFixed(2).replace('.',',')}/4,50 · Đúng/sai: ${r.tfScore.toFixed(2).replace('.',',')}/4,00 · Trả lời ngắn: ${r.shortScore.toFixed(2).replace('.',',')}/1,50`;document.getElementById('review').innerHTML=r.details.map(d=>`<tr><td>${d[0]}</td><td class="${d[3]?'correct':'wrong'}">${d[3]?'Đúng':'Chưa đúng'}<div class="note">Bạn chọn: ${d[1]} · Đáp án: ${d[2]}</div></td><td>${d[4].toFixed(2).replace('.',',')}</td></tr>`).join('');}
+render();
+let saved=null;try{saved=localStorage.getItem('exam135_submitted')}catch(e){}
+if(saved){try{showResult(JSON.parse(saved));document.getElementById('locked').style.display='block';document.getElementById('exam').style.display='none';submitted=true}catch(e){}}
+const clock=setInterval(tick,1000);tick();
+document.getElementById('submit').addEventListener('click',()=>submitExam(false));
+</script>
+</body></html>
